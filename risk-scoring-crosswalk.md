@@ -1,7 +1,7 @@
 # Risk Scoring Crosswalk
 > OHS and GRC risk scoring are the same underlying logic with
-> different variables - and OHS got one of those variables right
-> that GRC is still missing.
+> different variables - and OHS makes one of those variables,
+> exposure, visible in the score.
 
 ---
 
@@ -27,13 +27,15 @@ opinions. With one, they are evidence.
 This document maps the Fine-Kinney risk scoring method - used across
 a decade of OHS practice on factory floors, oil rigs, and marine
 environments - onto NIST 800-30 risk scoring. The two models share
-the same underlying logic. Fine-Kinney is more precise because it
-separates Exposure from Likelihood - capturing how frequently assets
-or people contact a threat source as an independent risk multiplier.
+the same underlying logic. Fine-Kinney scores Exposure
+separately from Likelihood, so how often assets or people contact a
+threat source is visible as its own multiplier. NIST 800-30 does not
+score it separately, though an assessor can weigh it when judging
+likelihood.
 
 **The argument:** GRC risk scoring should adopt a three-variable
-model explicitly. Frequency of contact changes the risk profile in
-ways a two-variable model consistently misses.
+model explicitly. Frequency of contact changes the risk profile, and
+it is easy to overlook when it is folded into likelihood.
 
 ---
 
@@ -127,7 +129,7 @@ ways a two-variable model consistently misses.
 |-------------|-------------|-------|
 | Likelihood (0.5-10) | Likelihood (Very Low-Very High) | Direct equivalent |
 | Consequence (1-100) | Impact (Very Low-Very High) | Direct equivalent |
-| Exposure (0.5-10) | **Not explicitly modeled** | **The gap** |
+| Exposure (0.5-10) | **Not scored separately** | **The difference** |
 | Quantitative score | Qualitative matrix | Different output, same logic |
 | Stop activity > 400 | Very High - immediate action | Equivalent escalation threshold |
 
@@ -136,15 +138,15 @@ a risk level that drives prioritization, and escalate the highest
 scores to immediate action.
 
 **Where they diverge:** Fine-Kinney separates Exposure from
-Likelihood. NIST collapses them together - losing precision for
-risks involving frequent asset-threat contact.
+Likelihood. NIST 800-30 leaves it to the assessor to weigh within
+likelihood, so its effect on the score is harder to see.
 
 ---
 
 ## The Exposure Gap
 
-**NIST 800-30's two-variable model systematically underscores
-risks involving frequent contact between assets and threat sources.**
+**When exposure is not scored separately, frequent contact between
+assets and threat sources can be underweighted.**
 
 ### The Problem
 
@@ -157,9 +159,10 @@ risks involving frequent contact between assets and threat sources.**
 | **NIST 800-30 score** | **High** | **High** |
 | **Fine-Kinney score** | **Substantial** | **Very High** |
 
-NIST scores these identically. Fine-Kinney scores System B
-dramatically higher - because 500 daily users create exponentially
-more exploit opportunities than 2 monthly users.
+If both are rated High likelihood, the NIST matrix scores them the
+same. Fine-Kinney scores System B six times higher. With Likelihood 6
+and Consequence 15 for both, System A (Exposure 1) scores 90 and
+System B (Exposure 6) scores 540.
 
 ### Where Exposure Matters Most in GRC
 
@@ -246,11 +249,10 @@ A score with documented rationale is evidence.**
 ## Key Takeaways
 
 - Fine-Kinney and NIST 800-30 are the same underlying logic -
-  probability × severity - with different levels of precision
-- Fine-Kinney's three-variable model is more precise because it
-  separates Exposure from Likelihood
-- Exposure - frequency of asset-threat contact - is an independent
-  risk multiplier a two-variable model misses
+  probability × severity - with different levels of detail
+- Fine-Kinney scores Exposure separately from Likelihood
+- Scoring Exposure - frequency of asset-threat contact - on its own
+  makes its effect visible and easier to challenge
 - GRC risk scoring should adopt: Likelihood × Exposure × Impact
 - Risk scores are only as defensible as the process that produced
   them - consensus, conservative bias, documented rationale
@@ -262,7 +264,7 @@ A score with documented rationale is evidence.**
 
 **Dara Thomas** - GRC Analyst & Consultant | Human-Centered Risk & Compliance
 
-[LinkedIn](YOUR_LINKEDIN_URL) · dara.thomas.grc@gmail.com · [GitHub Portfolio](https://github.com/DaraStaysCurious)
+[LinkedIn](https://www.linkedin.com/in/darafthomas/) · dara.thomas.grc@gmail.com · [GitHub Portfolio](https://github.com/DaraStaysCurious)
 
 ---
 

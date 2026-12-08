@@ -49,13 +49,12 @@ and different domain. The complete mapping is in
 [`risk-scoring-crosswalk.md`](risk-scoring-crosswalk.md), and
 [`corrective-action-to-remediation.md`](corrective-action-to-remediation.md).
 
-**2. OHS risk scoring is more precise than NIST 800-30.**
-The Fine-Kinney method uses three variables — Likelihood, Exposure,
-and Consequence — where NIST 800-30 uses two. The missing variable
-is Exposure: how frequently assets or people come into contact with
-a threat source. Frequency of contact is an independent risk
-multiplier that a two-variable model consistently underscores. The
-full argument is in
+**2. OHS risk scoring makes exposure visible.**
+The Fine-Kinney method scores three variables — Likelihood, Exposure,
+and Consequence. NIST 800-30 scores likelihood and impact, and leaves
+an assessor to weigh Exposure (how often assets or people come into
+contact with a threat source) within likelihood. Scoring it separately
+makes it harder to overlook. The full argument is in
 [`risk-scoring-crosswalk.md`](risk-scoring-crosswalk.md).
 
 **3. GRC is missing a human factors methodology that OHS has
@@ -112,8 +111,8 @@ The difference is the domain. The methodology is identical.
 
 - OHS and GRC risk assessment are structurally identical —
   same process, different vocabulary
-- Fine-Kinney's three-variable model is more precise than NIST
-  800-30's two-variable model — Exposure is the missing variable
+- Fine-Kinney scores Exposure separately; NIST 800-30 leaves it
+  to the assessor to weigh within likelihood
 - GRC's primary gap is human factors methodology — OHS has it,
   GRC inconsistently applies it
 - Controls designed without user input get routed around — always
@@ -127,4 +126,4 @@ The difference is the domain. The methodology is identical.
 
 **Dara Thomas** — GRC Analyst & Consultant | Human-Centered Risk & Compliance
 
-[LinkedIn](YOUR_LINKEDIN_URL) · dara.thomas.grc@gmail.com · [GitHub Portfolio](https://github.com/DaraStaysCurious)
+[LinkedIn](https://www.linkedin.com/in/darafthomas/) · dara.thomas.grc@gmail.com · [GitHub Portfolio](https://github.com/DaraStaysCurious)
